@@ -1,4 +1,4 @@
-# 🛡️ SafeYatra – MERN Stack Authentication Application
+# 🛡️ Safe-Journey – MERN Stack Authentication Application
 
 ![Node.js](https://img.shields.io/badge/Node.js-v18+-green?logo=node.js)
 ![React](https://img.shields.io/badge/React-v18-blue?logo=react)
@@ -74,6 +74,7 @@ SIH/
 ```bash
 cd backend
 npm install
+
 
 
 
